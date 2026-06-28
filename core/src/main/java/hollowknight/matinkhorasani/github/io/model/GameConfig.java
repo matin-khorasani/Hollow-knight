@@ -20,35 +20,41 @@ public class GameConfig {
     public static float HURT_LOCK_DURATION = 0.3f;
     public static float KNOCKBACK_X = 280f;
     public static float KNOCKBACK_Y = 180f;
+    public static int NAIL_DAMAGE = 1;
 
     public static int MAX_MASKS = 5;
     public static int MAX_SOUL = 99;
     public static int SOUL_PER_HIT = 11;
     public static int SOUL_COST_FOCUS = 33;
 
-    public static float KNIGHT_WIDTH  = 32f;
-    public static float KNIGHT_HEIGHT = 48f;
+    public static float KNIGHT_WIDTH  = 60f;
+    public static float KNIGHT_HEIGHT = 80f;
+    public static final float ATTACK_WIDTH = 105f;
+    public static final float ATTACK_HEIGHT = 58f;
+
+    public static float KNIGHT_RENDER_WIDTH  = 349f * 0.7f;
+    public static float KNIGHT_RENDER_HEIGHT = 186f * 0.7f;
 
     //Enemies' detail
     public static float ENEMY_KNOCKBACK_X = 150f;
 
     public static int   CRAWLID_HP = 2;
     public static float CRAWLID_SPEED = 60f;
-    public static float CRAWLID_WIDTH = 24f;
-    public static float CRAWLID_HEIGHT = 18f;
+    public static float CRAWLID_WIDTH = 301f * 0.6f;
+    public static float CRAWLID_HEIGHT = 149f * 0.6f;
 
     public static int   HORNHEAD_HP = 3;
     public static float HORNHEAD_PATROL_SPEED = 70f;
     public static float HORNHEAD_CHARGE_SPEED = 280f;
-    public static float HORNHEAD_WIDTH = 36f;
-    public static float HORNHEAD_HEIGHT = 32f;
+    public static float HORNHEAD_WIDTH = 239f * 0.6f;
+    public static float HORNHEAD_HEIGHT =219f * 0.6f;
     public static float HORNHEAD_WALK_DURATION = 3.0f;
     public static float HORNHEAD_REST_DURATION = 1.5f;
-    public static float HORNHEAD_VISION_WIDTH = 180f;
+    public static float HORNHEAD_VISION_WIDTH = 380f;
     public static float HORNHEAD_VISION_HEIGHT = 40f;
 
-    public static final float CRYSTALGUARDIAN_WIDTH = 40f;
-    public static final float CRYSTALGUARDIAN_HEIGHT = 48f;
+    public static final float CRYSTALGUARDIAN_WIDTH = 285f * 0.6f;
+    public static final float CRYSTALGUARDIAN_HEIGHT = 189f * 0.6f;
     public static final int CRYSTALGUARDIAN_HP = 4;
     public static final float CRYSTALGUARDIAN_LASER_RANGE = 400f;
     public static final float CRYSTALGUARDIAN_ENRAGE_SPEED = 220f;
@@ -77,4 +83,9 @@ public class GameConfig {
     public static int   HOWLING_WRAITHS_DAMAGE = 1;
 
     public static int SPELL_SOUL_COST = 33;
+
+    public static float WORLD_WIDTH  = 1280f;
+    public static float WORLD_HEIGHT = 720f;
+
+    public static float DEATH_ANIM_DURATION = 2.0f;
 }
