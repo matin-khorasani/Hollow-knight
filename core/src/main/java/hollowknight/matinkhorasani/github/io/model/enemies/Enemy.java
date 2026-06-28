@@ -17,15 +17,17 @@ public abstract class Enemy {
     public float stateTime;
     public final float width;
     public final float height;
+    private float stateAnimTime;
+    private EnemyState lastState;
     public Enemy(float x, float y, float width, float height, int hp) {
         this.width = width;
         this.height = height;
-        this.hp       = hp;
-        this.maxHp    = hp;
+        this.hp = hp;
+        this.maxHp = hp;
         this.position = new Vector2(x, y);
         this.velocity = new Vector2(0, 0);
-        this.hitbox   = new Rectangle(x, y, width, height);
-        this.state    = EnemyState.IDLE;
+        this.hitbox = new Rectangle(x, y, width, height);
+        this.state = EnemyState.IDLE;
         this.facingRight = true;
     }
     public abstract void updateAI(float delta, Knight knight);
@@ -35,6 +37,14 @@ public abstract class Enemy {
         if (stateTime > 0) stateTime -= delta;
         hitbox.setPosition(position.x, position.y);
         updateAI(delta, knight);
+        tickStateAnimTime(delta);
+    }
+    public void tickStateAnimTime(float delta) {
+        if (lastState != state) {
+            stateAnimTime = 0f;
+            lastState = state;
+        }
+        stateAnimTime += delta;
     }
     public void takeDamage(int amount) {
         hp -= amount;
@@ -43,8 +53,11 @@ public abstract class Enemy {
             hp = 0;
             velocity.set(0, 0);
         }
-        else {
-            //velocity.x = hitDirection.x * GameConfig.ENEMY_KNOCKBACK_X;
+    }
+    public void takeDamage(int amount, float knockbackDir) {
+        takeDamage(amount);
+        if (state != EnemyState.DEAD) {
+            velocity.x = knockbackDir * GameConfig.ENEMY_KNOCKBACK_X;
         }
     }
     public float distance(Knight knight) {
@@ -64,4 +77,9 @@ public abstract class Enemy {
     public boolean isAlive() {
         return !(state == EnemyState.DEAD);
     }
+
+    public EnemyState getState() {
+        return state;
+    }
+    public float getStateAnimTime() { return stateAnimTime; }
 }
