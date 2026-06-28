@@ -25,7 +25,7 @@ public abstract class GroundEnemy extends Enemy {
         if (wallAhead || cliffAhead) flip();
         if (facingRight) velocity.x = moveSpeed;
         else velocity.x = -moveSpeed;
-        position.x = velocity.x * delta;
+        position.x += velocity.x * delta;
     }
 
     public boolean isWallAhead() {
