@@ -66,14 +66,11 @@ public class HuskHornhead extends GroundEnemy{
             flip();
             return;
         }
-        position.x += velocity.x * delta;
     }
     @Override
     public void updateAI(float delta, Knight knight) {
+        if (isInKnockback()) return;
         updateVisionBox();
-//        System.out.println("HuskHornhead state: " + state +
-//            " stateTime: " + stateTime +
-//            " visionOverlap: " + visionBox.overlaps(knight.hitbox));
         switch (state) {
             case PATROLLING : updatePatrol(delta, knight); break;
             case CHARGING : updateCharge(delta); break;
@@ -84,5 +81,8 @@ public class HuskHornhead extends GroundEnemy{
     public void onHitKnight() {
         chargeCooldown = 1.0f;
         velocity.x = 0;
+    }
+    public void resetStateTime() {
+        stateTime = GameConfig.HORNHEAD_WALK_DURATION;
     }
 }
