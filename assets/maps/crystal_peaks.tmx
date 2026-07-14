@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="220" height="80" tilewidth="16" tileheight="16" infinite="0" nextlayerid="13" nextobjectid="67">
+ <tileset firstgid="1" name="conveyor_belt_simple0000" tilewidth="16" tileheight="16" tilecount="38" columns="19">
+  <image source="../crystal/conveyor_belt_simple0000.png" width="306" height="42"/>
+ </tileset>
+ <tileset firstgid="39" name="conveyor_belt0006" tilewidth="16" tileheight="16" tilecount="110" columns="22">
+  <image source="../crystal/conveyor_belt0006.png" width="366" height="87"/>
+ </tileset>
+ <tileset firstgid="149" name="conveyor_belt0000" tilewidth="16" tileheight="16" tilecount="115" columns="23">
+  <image source="../crystal/conveyor_belt0000.png" width="368" height="89"/>
+ </tileset>
+ <tileset firstgid="264" name="crumble_floor" tilewidth="16" tileheight="16" tilecount="153" columns="17">
+  <image source="../crystal/crumble_floor.png" width="281" height="145"/>
+ </tileset>
+ <tileset firstgid="417" name="Mines_Layered_0025_a" tilewidth="16" tileheight="16" tilecount="208" columns="16">
+  <image source="../crystal/Mines_Layered_0025_a.png" width="256" height="214"/>
+ </tileset>
+ <tileset firstgid="625" name="Mines_Layered_0029_a" tilewidth="16" tileheight="16" tilecount="128" columns="16">
+  <image source="../crystal/Mines_Layered_0029_a.png" width="256" height="138"/>
+ </tileset>
+ <tileset firstgid="753" name="mines_additions_03_0002_a" tilewidth="16" tileheight="16" tilecount="64" columns="16">
+  <image source="../crystal/mines_additions_03_0002_a.png" width="266" height="74"/>
+ </tileset>
+ <tileset firstgid="817" name="centipede_pit0000" tilewidth="16" tileheight="16" tilecount="442" columns="34">
+  <image source="../crystal/centipede_pit0000.png" width="555" height="217"/>
+ </tileset>
+ <tileset firstgid="1259" name="mines_BG_blur_02" tilewidth="16" tileheight="16" tilecount="48" columns="6">
+  <image source="../crystal/mines_BG_blur_02.png" width="103" height="128"/>
+ </tileset>
+ <tileset firstgid="1307" name="mines_floor_rocks_0002_Layer-3" tilewidth="16" tileheight="16" tilecount="20" columns="10">
+  <image source="../crystal/mines_floor_rocks_0002_Layer-3.png" width="167" height="45"/>
+ </tileset>
+ <tileset firstgid="1327" name="Mines_Layered_0053_a" tilewidth="16" tileheight="16" tilecount="880" columns="22">
+  <image source="../crystal/Mines_Layered_0053_a.png" width="356" height="653"/>
+ </tileset>
+ <tileset firstgid="2207" name="mine_break_wall_02" tilewidth="16" tileheight="16" tilecount="285" columns="15">
+  <image source="../crystal/mine_break_wall_02.png" width="240" height="314"/>
+ </tileset>
+ <tileset firstgid="2492" name="mine_break_wall" tilewidth="16" tileheight="16" tilecount="234" columns="13">
+  <image source="../crystal/mine_break_wall.png" width="222" height="302"/>
+ </tileset>
+ <tileset firstgid="2726" name="summit__0005_lore_stone_03" tilewidth="16" tileheight="16" tilecount="520" columns="26">
+  <image source="../crystal/summit__0005_lore_stone_03.png" width="419" height="327"/>
+ </tileset>
+ <tileset firstgid="3246" name="summit__0004_lore_stone_01_shine" tilewidth="16" tileheight="16" tilecount="168" columns="12">
+  <image source="../crystal/summit__0004_lore_stone_01_shine.png" width="204" height="231"/>
+ </tileset>
+ <tileset firstgid="3414" name="crystal_shot" tilewidth="16" tileheight="16" tilecount="27" columns="3">
+  <image source="../crystal/crystal_shot.png" width="49" height="158"/>
+ </tileset>
+ <tileset firstgid="3441" name="golems_0001_hanging" tilewidth="16" tileheight="16" tilecount="1364" columns="31">
+  <image source="../crystal/golems_0001_hanging.png" width="510" height="712"/>
+ </tileset>
+ <tileset firstgid="4805" name="SpriteAtlasTexture-Break_Mines-512x1024-fmt12" tilewidth="16" tileheight="16" tilecount="2048" columns="32">
+  <image source="../crystal/SpriteAtlasTexture-Break_Mines-512x1024-fmt12.png" width="512" height="1024"/>
+ </tileset>
+ <tileset firstgid="6853" name="Crystal Hunter - atlas0 #25207" tilewidth="16" tileheight="16" tilecount="4096" columns="64">
+  <image source="../crystal/Crystal Hunter - atlas0 #25207.png" width="1024" height="1024"/>
+ </tileset>
+ <tileset firstgid="10949" name="CIdle" tilewidth="1425" tileheight="189" tilecount="1" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image source="../enemies/CIdle.png" width="1425" height="189"/>
+  </tile>
+ </tileset>
+ <tileset firstgid="10950" name="Attack Anticipate_000" tilewidth="239" tileheight="219" tilecount="1" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image source="../tileset/anim/animation/Husk_Hornhead/Attack Anticipate_000.png" width="239" height="219"/>
+  </tile>
+ </tileset>
+ <tileset firstgid="10951" name="Evade_003" tilewidth="285" tileheight="189" tilecount="1" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image source="../tileset/anim/animation/Crystallized/Evade_003.png" width="285" height="189"/>
+  </tile>
+ </tileset>
+ <tileset firstgid="10952" name="Fly_000" tilewidth="169" tileheight="220" tilecount="1" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image source="../Fly_000.png" width="169" height="220"/>
+  </tile>
+ </tileset>
+ <tileset firstgid="10953" name="mine_break_wall_02" tilewidth="16" tileheight="16" tilecount="285" columns="15">
+  <image source="../crystal/mine_break_wall_02.png" width="240" height="314"/>
+ </tileset>
+ <tileset firstgid="11238" name="summit__0002_lore_stone_03_shine" tilewidth="16" tileheight="16" tilecount="136" columns="8">
+  <image source="../crystal/summit__0002_lore_stone_03_shine.png" width="138" height="275"/>
+ </tileset>
+ <tileset firstgid="11374" name="breakablePath" tilewidth="626" tileheight="202" tilecount="1" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image source="../breakablePath.png" width="626" height="202"/>
+  </tile>
+ </tileset>
+ <tileset firstgid="11375" name="breakablePath_000" tilewidth="313" tileheight="202" tilecount="1" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image source="../breakablePath_000.png" width="313" height="202"/>
+  </tile>
+ </tileset>
+ <imagelayer id="2" name="Image Layer 1" offsetx="0" offsety="160" parallaxx="0.5" parallaxy="0.5">
+  <image source="Gemini_Generated_Image_pnnfkepnnfkepnnf.jpg" width="3390" height="1120"/>
+ </imagelayer>
+ <layer id="5" name="background" width="220" height="80">
+  <data encoding="base64" compression="zlib">
+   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
+  </data>
+ </layer>
+ <objectgroup id="9" name="Transitions">
+  <properties>
+   <property name="targetRoom" value="FORGOTTEN_CROSSROADS"/>
+  </properties>
+  <object id="60" x="3270" y="318" width="44" height="108">
+   <properties>
+    <property name="spawnX" type="float" value="35"/>
+    <property name="spawnY" type="float" value="1200"/>
+    <property name="targetRoom" value="FORGOTTEN_CROSSROADS"/>
+   </properties>
+  </object>
+  <object id="66" x="82" y="950" width="98" height="146">
+   <properties>
+    <property name="spawnX" type="float" value="10"/>
+    <property name="spawnY" type="float" value="300"/>
+    <property name="targetRoom" value="BOSS_ARENA"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <layer id="8" name="back background" width="220" height="80">
+  <data encoding="base64" compression="zlib">
+   eJztwQENAAAAwqD3T20PBxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwLcBEw8AAQ==
+  </data>
+ </layer>
+ <objectgroup id="6" name="enemies">
+  <object id="40" gid="10950" x="2258.5" y="450.5" width="239" height="219">
+   <properties>
+    <property name="enemyType" value="HUSK_HORNHEAD"/>
+   </properties>
+  </object>
+  <object id="41" name="Evade_003" gid="2147494599" x="455.5" y="1115.5" width="285" height="189">
+   <properties>
+    <property name="enemyType" value="CRYSTAL_GUARDIAN"/>
+   </properties>
+  </object>
+  <object id="53" gid="10952" x="1658" y="494" width="169" height="220">
+   <properties>
+    <property name="enemyType" value="CRYSTAL_HUNTER"/>
+   </properties>
+  </object>
+  <object id="55" gid="10952" x="911.5" y="922" width="169" height="220">
+   <properties>
+    <property name="enemyType" value="CRYSTAL_HUNTER"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <layer id="1" name="main" width="220" height="80">
+  <data encoding="base64" compression="zlib">
+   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
+  </data>
+ </layer>
+ <layer id="3" name="foreground" width="220" height="80">
+  <data encoding="base64" compression="zlib">
+   eJzt00VzHFcUQOEWy5JCBpHp2oFVwMyBVcDMgVXAzIFVmGkdRgfWYaZVwMyBVcBsCwwhgyDHPyCanppJyYrOqfpW897rnq53k8TMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzM/su+rkiSb/AtvsMarMU6rMcGbMQmbMYWbMU2bMeOis7+B2Zdp5+Zl1/wK37DTuzCbuzBXuzDfhzAQTSgEU1odt7MUneMeTmOEziJFrSiDe2nZqkySQpQiCIUowSlKEN5ZWf/A7OuU0/mpRd6ow+qUYNa1KEefdEP/TEAAxEYhMHOm1nqLmReLsLFuARDMBTDMBwjMBKjMBpjMBbjMB4TnDez1F3JvFyFq3ENJmISJmMKpmIapmMGZmIWZmMO5jpvZqm7kXm5CTfjFszDfCzAQizCYizBUizDcqzASqxy3sxSdyfzchfuxj24F/fhfjyAB/EQHsYjeBSP4XE8gSedN7PUPcW8PI1n8Cyew/N4AS/iJbyMV/AqVuM1vI438KbzZpa6t5iXt/EO3sV7eB8f4EN8hI/xCT7FZ/gcX+BLfOW8maVuDfOyFuuwHhuwEZuwGVuwFduwHTvwPX7Aj/jJeTNL3U7mZRd2Yw/2Yh/24wAOogGNaEIzDuEwjuCo82aWuhbmpRVtaD81O1VJUoBCFKEYJShFGcrRAxWoRFVVZ/8Ds65TNfNSg1rUoR590Q/9MQADERiEwTgX5+F8XOC8maVuCPMyFMMwHCMwEqMwGmMwFuMwHhNwKS7D5bgii3nrU5KsPgs9UITW4mT13ziCBvzbPn4L1gRrgz3B3uCM4KzgzMjXMzM9J+1ZubxvPr+bnX5NZF4mYTKmYCqmYTpmYCZmYTbmYC6uxXW4HjdkMW/V3JWzUYFitHFXjuEoGju4N/wWrAnWBnuCvcEZwVlRneH+ZvPMTM9Je1Yu75vP72anX/OYl/lYgIVYhMVYgqVYhuVYgZVYhVtxG27HHVnMWw135RxUogTt3JXj+B1NHdwbfgvWBGuDPcHe4IzgrKjJcH+zeWam56Q9K5f3zed3s+5dLXelJ6pQigQnuC9/oLmDe8NvwZpgbbAn2BucEZwVtRnubzbPzPSctGfl8r75/G7WvavjnvTCGShDAU5yX/7EoQ7uDb8Fa4K1wZ5gb3BGcFbUZbi/2Twz03PSnpXL++bzu1n3rp570htnohyFaOG+/IXDHdwbfgvWBGuDPcHe4IzgrKjPcH+zeWam56Q9K5f3zed3MzMzMzMzMzMzMzMzMzP7P/cPl7O8Aw==
+  </data>
+ </layer>
+ <layer id="4" name="Tile Layer 5" width="220" height="80">
+  <data encoding="base64" compression="zlib">
+   eJzt00lOQlEARNGn/m8Lgi3C/ncHSKNg3xRDFvBC8nNOcuc1qVIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACALps2pczSPD2nRVo2h14F3bTKt9bpJb2mTdr6G1Txlm+9p4/0mb7St79BFT/51m/6232sLeUoHbeHXgXddJJvNalNp+ksnfsbVHGRb12mq9RL/XTtb1DFIN8appt0m+7Svb9BFQ/51mMapac0ThN/A9jzD1fOFlQ=
+  </data>
+ </layer>
+ <objectgroup id="7" name="collisions">
+  <object id="2" x="2285.49" y="440.376" width="1062.03" height="118.947">
+   <properties>
+    <property name="type" value="floor"/>
+   </properties>
+  </object>
+  <object id="5" x="1795" y="553" width="248" height="49">
+   <properties>
+    <property name="type" value="floor"/>
+   </properties>
+  </object>
+  <object id="8" x="1541" y="745" width="245" height="54">
+   <properties>
+    <property name="type" value="floor"/>
+   </properties>
+  </object>
+  <object id="12" x="1892" y="936" width="248" height="54">
+   <properties>
+    <property name="type" value="floor"/>
+   </properties>
+  </object>
+  <object id="18" x="1924" y="972" width="5" height="13"/>
+  <object id="19" x="6.06061" y="438.788" width="1515.15" height="93.9394">
+   <properties>
+    <property name="type" value="floor"/>
+   </properties>
+  </object>
+  <object id="20" x="3121.21" y="1244.85"/>
+  <object id="21" x="3121.21" y="1244.85"/>
+  <object id="26" x="-5.68434e-14" y="1111.51" width="1817.94" height="166.667">
+   <properties>
+    <property name="type" value="floor"/>
+   </properties>
+  </object>
+  <object id="29" x="1655.5" y="799.5" width="32" height="41">
+   <properties>
+    <property name="type" value="spike"/>
+   </properties>
+  </object>
+  <object id="30" x="1660" y="841.5" width="24.5" height="29.5">
+   <properties>
+    <property name="type" value="spike"/>
+   </properties>
+  </object>
+  <object id="31" x="1665.5" y="872.5" width="14.5" height="37">
+   <properties>
+    <property name="type" value="spike"/>
+   </properties>
+  </object>
+  <object id="33" x="1466.33" y="546.333" width="28" height="61.3333">
+   <properties>
+    <property name="type" value="spike"/>
+   </properties>
+  </object>
+  <object id="34" x="1471.67" y="609" width="18" height="20">
+   <properties>
+    <property name="type" value="spike"/>
+   </properties>
+  </object>
+  <object id="35" x="1477.67" y="630.667" width="6.66667" height="25">
+   <properties>
+    <property name="type" value="spike"/>
+   </properties>
+  </object>
+  <object id="37" x="1808" y="1096" width="1552" height="182">
+   <properties>
+    <property name="type" value="spike"/>
+   </properties>
+  </object>
+  <object id="58" x="3350" y="4" width="164" height="1274">
+   <properties>
+    <property name="type" value="wall"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="10" name="BreakableWalls">
+  <object id="64" x="582" y="-1" width="214" height="430">
+   <properties>
+    <property name="flip" type="bool" value="true"/>
+    <property name="id" value="secret"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="12" name="SecretAreas">
+  <object id="65" x="-2" y="-2" width="610" height="421">
+   <properties>
+    <property name="id" value="secret"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

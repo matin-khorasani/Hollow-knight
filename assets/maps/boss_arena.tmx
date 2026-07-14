@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="120" height="48" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="12">
+ <tileset firstgid="1" name="cd_pillar_01" tilewidth="16" tileheight="16" tilecount="96" columns="6">
+  <image source="../tileset/شس/Architecture &amp; Environment/Area specfic architecture/Forgotten Crossroads/cd_pillar_01.png" width="97" height="256"/>
+ </tileset>
+ <tileset firstgid="97" name="plat_lifts_0002_a" tilewidth="16" tileheight="16" tilecount="96" columns="24">
+  <image source="../plat_lifts_0002_a.png" width="392" height="67"/>
+ </tileset>
+ <tileset firstgid="193" name="Gemini_Generated_Image_fbrn48fbrn48fbrn" tilewidth="16" tileheight="16" tilecount="0" columns="100">
+  <image source="Gemini_Generated_Image_fbrn48fbrn48fbrn.png" width="1600" height="656"/>
+ </tileset>
+ <imagelayer id="3" name="Image Layer 1" offsetx="0" offsety="-28.9697">
+  <image source="Gemini_Generated_Image_fbrn48fbrn48fbrn.png" width="1951" height="800"/>
+ </imagelayer>
+ <objectgroup id="6" name="BossTrigger">
+  <object id="11" x="604.511" y="477.17" width="60" height="150"/>
+ </objectgroup>
+ <objectgroup id="4" name="collisions">
+  <object id="2" x="-6.06061" y="633.333" width="1921.21" height="133.333">
+   <properties>
+    <property name="type" value="floor"/>
+   </properties>
+  </object>
+  <object id="4" x="-3.0303" y="90.6061" width="6.06061" height="536.667">
+   <properties>
+    <property name="type" value="wall"/>
+   </properties>
+  </object>
+  <object id="7" x="1908" y="126" width="16" height="492">
+   <properties>
+    <property name="type" value="wall"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="5" name="enemies">
+  <object id="9" x="1505.31" y="451.483" width="350" height="204">
+   <properties>
+    <property name="enemyType" value="FALSE_KNIGHT"/>
+   </properties>
+  </object>
+  <object id="10" name="DefaultSpawn" x="297.478" y="556"/>
+ </objectgroup>
+ <layer id="2" name="background" width="120" height="48">
+  <data encoding="base64" compression="zlib">
+   eJztl1lXDlAYRhNCJEmJUFQqQyFTSoYGUyoyJOP//xX2T3guTt9p7XX2Wvv6fffl09XVOY5gNx7FY3gcezp4/yAxt6WcwJN4CnvxNJ6p+lE5zG0pfXgW+/EcDuD5qh+Vw9yWMogXcAiH8SKOVP2oHOa2lEt4GUfxCl7Fa1U/Koe5LWUMx/E63sAJnKz5UEHMbSlTeBOncQZn8VbVj8phbku5jXfwLs7hPN6r+lE5zG0p9/EBLuBDfISPq35UDnNbyhN8iov4DJdwuepH5TC3pTzHFXyBL/EVvq75UEHMbSnmjWhuSzFvRHNbinkjmttSzBvR3JZi3ojmthTzRjS3pZg3orktxbwRzW0p5o1obksxb0RzW4p5I5rbUswb0dyWYt6I5rYU80Y0t6WYN6K5LcW8Ec1tKeaNaG5LMW9Ec1uKeSOa21LMG9HclmLeiOa2FPNGNLelmDeiuS3FvBHNbSmruIbruIFv8G3Vj8phbkt5h+/xA27iR9yq+lE5zG0p27iDn/Az7uKXqh+Vw9yW8hW/4Xfcwx+4X/WjcpjbUn7iL/yNf/Av/qv5UEHMbY1Go9FoNBqNRqPRaBx2/gMfE1Qx
+  </data>
+ </layer>
+ <layer id="1" name="main" width="120" height="48">
+  <data encoding="base64" compression="zlib">
+   eJztztVuEFEUheE+aylQ3CUUWUiB4qG4O4QCxd0ejS+ZV+DiXKw/+ZLJzJyz98xMa6211lprrbXWWmuttdZaa6211lprrbXWWmuttdZaa6211lprrbXWWmuttdbaWM2yhjnWso71zLOBjWxiM1vYyja2s4Od7GI3e9jLPvZP4jnexbf4J/6NM3E27oi74s64O2bErJgZs2OH2CV2it1ix9g1s5Mh9x5trwPOLXCQQxzmCOEoxzjOCRY5ySlOs8QZznKO81zgIpcm8Rzv4lv8E//GmTgbd8RdcWfcHTNiVsyM2bFD7BI7xW6xYxamnYfde7S9Lju3zBWuco3r3OAmt7jNHe5yj/s84CGPeMwTnvKM57yYxHO8i2/xT/wbZ+Js3BF3xZ1xd8yIWTEzZscOsUvsFLvFjlmedh5279H2euncCq94zRtWecs73vOBj3ziM1/4yje+84Of/OI3f/g7ied4F9/in/g3zsTZuCPuijvj7pgRs2JmzI4dYpfYKXaLHbMy7Tzs3qPttVpVVVVV/9U/gps+OQ==
+  </data>
+ </layer>
+</map>

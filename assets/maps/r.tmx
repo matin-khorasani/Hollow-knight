@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="200" height="60" tilewidth="16" tileheight="16" infinite="0" nextlayerid="10" nextobjectid="50">
+ <imagelayer id="1" name="Image Layer 1" offsetx="0" offsety="160" parallaxx="0.5" parallaxy="0.5">
+  <image source="Gemini_Generated_Image_bzf76lbzf76lbzf7.jpg" width="4843" height="1600"/>
+ </imagelayer>
+ <objectgroup id="2" name="collisions">
+  <object id="1" x="0" y="100" width="3200" height="150">
+   <properties>
+    <property name="type" value="floor"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="3" name="Transitions">
+  <object id="2" x="0" y="250" width="40" height="150">
+   <properties>
+    <property name="spawnX" type="float" value="35"/>
+    <property name="spawnY" type="float" value="1200"/>
+    <property name="targetRoom" value="FORGOTTEN_CROSSROADS"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="4" name="enemies">
+  <object id="3" name="DefaultSpawn" x="150" y="710" width="1" height="1"/>
+  <object id="4" x="1600" y="250" width="350" height="204">
+   <properties>
+    <property name="enemyType" value="FALSE_KNIGHT"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="5" name="BossGates">
+  <object id="5" x="40" y="250" width="30" height="500">
+   <properties>
+    <property name="type" value="wall"/>
+   </properties>
+  </object>
+  <object id="6" x="3130" y="250" width="30" height="500">
+   <properties>
+    <property name="type" value="wall"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="6" name="BossTrigger">
+  <object id="7" x="700" y="250" width="60" height="150"/>
+ </objectgroup>
+</map>
