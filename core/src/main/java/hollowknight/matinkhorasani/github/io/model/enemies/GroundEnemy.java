@@ -16,16 +16,19 @@ public abstract class GroundEnemy extends Enemy {
 
     @Override
     public void updateAI(float delta, Knight knight) {
+        if (isInKnockback()) return;
         patrol(delta);
     }
     public void flip() {
         facingRight = !facingRight;
     }
     public void patrol(float delta) {
-        if (wallAhead || cliffAhead) flip();
+        if ((wallAhead || cliffAhead)){
+            flip();
+        }
         if (facingRight) velocity.x = moveSpeed;
         else velocity.x = -moveSpeed;
-        position.x += velocity.x * delta;
+        //position.x += velocity.x * delta;
     }
 
     public boolean isWallAhead() {

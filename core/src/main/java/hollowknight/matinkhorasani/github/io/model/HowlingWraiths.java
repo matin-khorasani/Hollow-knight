@@ -5,7 +5,7 @@ import com.badlogic.gdx.math.Rectangle;
 public class HowlingWraiths {
     public Rectangle hitbox;
     private boolean active;
-
+    private float elapsedTime;
     private int damageTicksRemaining;
     private float tickTimer;
     public HowlingWraiths(float knightX, float knightY) {
@@ -15,10 +15,12 @@ public class HowlingWraiths {
         active = true;
         damageTicksRemaining = 3;
         tickTimer = GameConfig.HOWLING_WRAITHS_TICK_INTERVAL;
+        elapsedTime = 0f;
     }
     public void update(float delta) {
         if (!active) return;
         tickTimer -= delta;
+        elapsedTime += delta;
     }
     public boolean shouldDealDamage() {
         if (!active) return false;
@@ -32,5 +34,8 @@ public class HowlingWraiths {
     }
     public boolean isActive() {
         return active;
+    }
+    public float getElapsedTime() {
+        return elapsedTime;
     }
 }
