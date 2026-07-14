@@ -10,8 +10,9 @@ public class CrystalGuardian extends Enemy{
     private Rectangle laserHitbox;
     private boolean laserIsActive;
     private float laserCooldownTimer;
+    private float laserDisplayTimer = 0f;
     public CrystalGuardian(float x, float y) {
-        super(x, y, GameConfig.CRYSTALGUARDIAN_WIDTH, GameConfig.CRYSTALGUARDIAN_HEIGHT
+        super(x, y, GameConfig.CRYSTALGUARDIAN_WIDTH/2f, GameConfig.CRYSTALGUARDIAN_HEIGHT
         , GameConfig.CRYSTALGUARDIAN_HP);
         laserHitbox = new Rectangle();
         laserIsActive = false;
@@ -20,8 +21,18 @@ public class CrystalGuardian extends Enemy{
     }
     @Override
     public void updateAI(float delta, Knight knight) {
+        if (isInKnockback()) return;
         laserCooldownTimer -= delta;
-        laserIsActive = false;
+        if (laserDisplayTimer > 0) {
+            laserDisplayTimer -= delta;
+            if (laserDisplayTimer <= 0) laserIsActive = false;
+        }
+        switch (state) {
+            case IDLE:      updateWatch(knight);          break;
+            case ATTACKING: updateLaser(delta, knight);   break;
+            case ENRAGED:   updateEnrage(delta, knight);  break;
+            default: break;
+        }
 
     }
     private boolean canSeeKnight(Knight knight) {
@@ -40,7 +51,7 @@ public class CrystalGuardian extends Enemy{
         }
     }
     private void updateEnrage(float delta, Knight knight) {
-        position.x = delta * velocity.x;
+        position.x += delta * velocity.x;
         if (stateTime <= 0) {
             state = EnemyState.IDLE;
             velocity.x = 0;
@@ -48,11 +59,22 @@ public class CrystalGuardian extends Enemy{
     }
     private void fireLaser() {
         laserIsActive = true;
-        float laserX;
-        if (facingRight) laserX = position.x + GameConfig.CRYSTALGUARDIAN_WIDTH;
-        else laserX = position.x - GameConfig.CRYSTALGUARDIAN_LASER_RANGE;
+        laserDisplayTimer = 0.3f;
+        float laserX, laserWidth;
+        if (facingRight){
+            laserX = position.x + GameConfig.CRYSTALGUARDIAN_WIDTH;
+            laserWidth = 3000f;
+        }
+        else{
+            laserWidth = 3000f;
+            laserX = position.x - laserWidth;
+        }
         laserHitbox.set(laserX, position.y + GameConfig.CRYSTALGUARDIAN_HEIGHT * 0.6f ,
-            GameConfig.CRYSTALGUARDIAN_LASER_RANGE, 12);
+            laserWidth, 12);
+    }
+    public float getLaserAlpha() {
+        if (!laserIsActive) return 0f;
+        return Math.max(0f, laserDisplayTimer / 0.3f); // fade out تدریجی
     }
     private void updateLaser(float delta, Knight knight) {
         if (stateTime > 0) {
@@ -65,5 +87,13 @@ public class CrystalGuardian extends Enemy{
         stateTime = GameConfig.CRYSTALGUARDIAN_ENRAGE_DURATION;
         if (facingRight) velocity.x = GameConfig.CRYSTALGUARDIAN_ENRAGE_SPEED;
         else velocity.x = -GameConfig.CRYSTALGUARDIAN_ENRAGE_SPEED;
+    }
+
+    public boolean isLaserActive() {
+        return laserIsActive;
+    }
+
+    public Rectangle getLaserHitbox() {
+        return laserHitbox;
     }
 }

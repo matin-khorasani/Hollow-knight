@@ -14,7 +14,7 @@ public class Projectile {
     public Projectile(float startX, float startY, Vector2 target) {
         this.position = new Vector2(startX, startY);
         this.target = new Vector2(target);
-        this.hitbox = new Rectangle(startX, startY, GameConfig.PROJECTILE_SIZE, GameConfig.PROJECTILE_SIZE);
+        this.hitbox = new Rectangle(startX + 300f, startY + 50f, GameConfig.PROJECTILE_HITBOX_X, GameConfig.PROJECTILE_HITBOX_Y);
         active = true;
         Vector2 direction = new Vector2(target.x - startX, target.y - startY).nor();
         this.velocity = new Vector2(direction.x * GameConfig.PROJECTILE_SPEED
@@ -22,8 +22,8 @@ public class Projectile {
     }
     public void update(float delta) {
         if (!active) return;
-        position.x = velocity.x * delta;
-        position.y = velocity.y * delta;
+        position.x += velocity.x * delta;
+        position.y += velocity.y * delta;
         hitbox.setPosition(position.x , position.y);
         if (position.dst(target) < GameConfig.PROJECTILE_ARRIVAL_THRESHOLD) active = false;
     }
